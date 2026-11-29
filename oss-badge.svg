@@ -93,17 +93,17 @@
 
   <!-- Stats -->
   <g transform="translate(48, 132)">
-    <text class="stat">28</text>
+    <text class="stat">29</text>
     <text class="stat-label" y="22">Projects</text>
   </g>
 
   <g transform="translate(220, 132)">
-    <text class="stat">69</text>
+    <text class="stat">71</text>
     <text class="stat-label" y="22">PRs merged</text>
   </g>
 
   <g transform="translate(390, 132)">
-    <text class="stat">12.3K</text>
+    <text class="stat">12.8K</text>
     <text class="stat-label" y="22">Lines changed</text>
   </g>
 
@@ -124,7 +124,7 @@
   <g transform="translate(48, 260)">
     <text class="repo-name">
       @jolt-lang/jolt
-      <tspan class="repo-stars"> ★ 401</tspan>
+      <tspan class="repo-stars"> ★ 419</tspan>
     </text>
 
     <text class="repo-meta" y="22">
@@ -167,8 +167,8 @@
   
   <g transform="translate(48, 484)">
     <text class="repo-name">
-      @emacs-love/weblorg
-      <tspan class="repo-stars"> ★ 302</tspan>
+      @orgzly-revived/orgzly-android-revived
+      <tspan class="repo-stars"> ★ 1.1K</tspan>
     </text>
 
     <text class="repo-meta" y="22">
