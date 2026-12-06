@@ -124,7 +124,7 @@
   <g transform="translate(48, 260)">
     <text class="repo-name">
       @jolt-lang/jolt
-      <tspan class="repo-stars"> ★ 419</tspan>
+      <tspan class="repo-stars"> ★ 440</tspan>
     </text>
 
     <text class="repo-meta" y="22">
@@ -135,7 +135,7 @@
   <g transform="translate(48, 316)">
     <text class="repo-name">
       @kit-clj/kit
-      <tspan class="repo-stars"> ★ 559</tspan>
+      <tspan class="repo-stars"> ★ 560</tspan>
     </text>
 
     <text class="repo-meta" y="22">
@@ -146,7 +146,7 @@
   <g transform="translate(48, 372)">
     <text class="repo-name">
       @hledgerorg/hledger
-      <tspan class="repo-stars"> ★ 4.8K</tspan>
+      <tspan class="repo-stars"> ★ 4.9K</tspan>
     </text>
 
     <text class="repo-meta" y="22">
@@ -168,7 +168,7 @@
   <g transform="translate(48, 484)">
     <text class="repo-name">
       @orgzly-revived/orgzly-android-revived
-      <tspan class="repo-stars"> ★ 1.1K</tspan>
+      <tspan class="repo-stars"> ★ 1.2K</tspan>
     </text>
 
     <text class="repo-meta" y="22">
